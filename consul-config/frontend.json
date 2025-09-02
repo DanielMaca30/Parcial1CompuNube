@@ -1,0 +1,13 @@
+{
+  "service": {
+    "id": "frontend-1",
+    "name": "frontend",
+    "tags": ["flask"],
+    "address": "frontend",
+    "port": 5001,
+    "check": {
+      "http": "http://frontend:5001/",
+      "interval": "10s"
+    }
+  }
+}

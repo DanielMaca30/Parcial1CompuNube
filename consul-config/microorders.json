@@ -1,0 +1,13 @@
+{
+  "service": {
+    "id": "microOrders-1",
+    "name": "microOrders",
+    "tags": ["flask"],
+    "address": "microorders",
+    "port": 5004,
+    "check": {
+      "http": "http://microorders:5004/health",
+      "interval": "10s"
+    }
+  }
+}

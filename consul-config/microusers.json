@@ -1,0 +1,13 @@
+{
+  "service": {
+    "id": "microUsers-1",
+    "name": "microUsers",
+    "tags": ["flask"],
+    "address": "microusers",
+    "port": 5002,
+    "check": {
+      "http": "http://microusers:5002/health",
+      "interval": "10s"
+    }
+  }
+}

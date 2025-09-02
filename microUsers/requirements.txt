@@ -1,0 +1,7 @@
+flask
+flask-cors
+flask-session
+sqlalchemy
+pymysql
+flask_sqlalchemy
+python-dotenv
